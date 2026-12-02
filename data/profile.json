@@ -1,0 +1,115 @@
+{
+  "name": "XXX",
+  "timezone": "Asia/Singapore",
+  "interests": {
+    "llm": 2.0,
+    "agent": 2.0,
+    "rag": 1.5,
+    "langchain": 1.5,
+    "langgraph": 1.5,
+    "evaluation": 1.2,
+    "fine-tuning": 1.0,
+    "reasoning": 1.0,
+    "multimodal": 0.8,
+    "time series": 1.0,
+    "forecasting": 1.0,
+    "python": 0.5,
+    "open-source": 0.8
+  },
+  "dislikes": [
+    "crypto scam",
+    "celebrity",
+    "giveaway"
+  ],
+  "level": "intermediate",
+  "known_topics": [
+    "transformer basics",
+    "prompt engineering",
+    "linear regression",
+    "lightgbm",
+    "lcel"
+  ],
+  "learning_goal": "Build reliable LLM agents and evaluate them properly",
+  "feeds": [
+    {
+      "name": "Hacker News (front page)",
+      "url": "https://hnrss.org/frontpage"
+    },
+    {
+      "name": "Hacker News (AI, 50+ points)",
+      "url": "https://hnrss.org/newest?q=LLM+OR+agent+OR+AI&points=50",
+      "timeout": 25
+    },
+    {
+      "name": "Lobsters (AI)",
+      "url": "https://lobste.rs/t/ai.rss"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/"
+    },
+    {
+      "name": "Latent Space (newsletter)",
+      "url": "https://www.latent.space/feed"
+    },
+    {
+      "name": "Import AI (newsletter)",
+      "url": "https://importai.substack.com/feed"
+    },
+    {
+      "name": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/.rss"
+    },
+    {
+      "name": "r/MachineLearning",
+      "url": "https://www.reddit.com/r/MachineLearning/.rss"
+    },
+    {
+      "name": "YouTube: AI Explained",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw"
+    },
+    {
+      "name": "YouTube: Andrej Karpathy",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ"
+    }
+  ],
+  "_feeds_note": "Reddit uses official OAuth API automatically when REDDIT_CLIENT_ID/SECRET are set in .env (else falls back to official .rss). YouTube uses official Atom XML feeds (+ local data/transcripts/<video_id>.(vtt|srt|txt), official OAuth captions via YOUTUBE_BEARER_TOKEN for owned channels, or official snippet description via YOUTUBE_API_KEY).",
+  "arxiv_categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "github_tool_repos": [
+    {
+      "repo": "langchain-ai/langgraph",
+      "desc": "LangGraph agent orchestration framework"
+    },
+    {
+      "repo": "huggingface/smolagents",
+      "desc": "Hugging Face smolagents lightweight tool-calling agents"
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "desc": "PydanticAI typed agent framework for Python"
+    }
+  ],
+  "planning": {
+    "day_start": "08:00",
+    "day_end": "22:30",
+    "max_deep_hours_per_day": 4,
+    "max_block_hours": 2,
+    "buffer_hours_before_deadline": 24,
+    "gap_minutes": 15,
+    "exercise_sessions_per_week": 3,
+    "exercise_minutes": 60,
+    "exercise_window": [
+      "17:00",
+      "21:00"
+    ],
+    "horizon_days": 7
+  }
+}

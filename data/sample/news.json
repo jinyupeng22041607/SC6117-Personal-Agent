@@ -1,0 +1,36 @@
+{
+  "_note": "Made-up demo stories (example.org links) across RSS, Reddit, newsletters and YouTube transcripts so the app runs offline. Real runs use the feeds in profile.json.",
+  "seen_yesterday": [
+    "Open-weights model OpenLM-70B released under Apache 2.0",
+    "Survey: 60% of companies now run RAG in production",
+    "Python 3.15 alpha adds faster startup"
+  ],
+  "items": [
+    {"source": "Hacker News", "hours_ago": 3, "title": "LangGraph adds durable human-in-the-loop checkpoints for agents", "link": "https://example.org/hn/langgraph-hitl", "summary": "New checkpoint API lets agents pause for approval and resume after restarts."},
+    {"source": "r/LocalLLaMA", "hours_ago": 4, "title": "LangGraph durable human-in-the-loop checkpoints for agents are out", "link": "https://example.org/reddit/langgraph-hitl", "summary": "Discussion thread on the new checkpointing for agent approval flows."},
+    {"source": "Simon Willison", "hours_ago": 6, "title": "Notes on LangGraph human-in-the-loop checkpoints for agents", "link": "https://example.org/simon/langgraph-hitl", "summary": "Hands-on notes and a short example of approval gates."},
+
+    {"source": "Hugging Face Blog", "hours_ago": 5, "title": "A practical guide to evaluating LLM agents with held-out task sets", "link": "https://example.org/hf/agent-eval", "summary": "Why tuning on your eval set inflates scores and how to build a held-out set."},
+    {"source": "YouTube: AI Explained", "hours_ago": 6, "title": "Evaluating LLM Agents Properly: Held-Out Task Sets vs LLM Judges", "link": "https://example.org/yt/agent-eval", "summary": "[Transcript] Today we walk through why benchmark contamination breaks agent evaluation, how held-out task sets compare against LLM-as-a-judge, and three failure modes to test."},
+    {"source": "r/MachineLearning", "hours_ago": 9, "title": "[D] Evaluating LLM agents: held-out task sets vs LLM-as-judge", "link": "https://example.org/reddit/agent-eval", "summary": "Thread comparing evaluation approaches for agents."},
+
+    {"source": "Hacker News", "hours_ago": 2, "title": "OpenLM-70B open-weights model released under Apache 2.0 - benchmarks inside", "link": "https://example.org/hn/openlm-70b", "summary": "Follow-up discussion with independent benchmark numbers."},
+
+    {"source": "r/MachineLearning", "hours_ago": 7, "title": "[R] Time series forecasting with foundation models: a reality check", "link": "https://example.org/reddit/ts-foundation", "summary": "Paper finds simple baselines still competitive on many forecasting datasets."},
+
+    {"source": "Latent Space (newsletter)", "hours_ago": 8, "title": "Show HN & Latent Space: A tiny RAG library in 300 lines of Python", "link": "https://example.org/latent/tiny-rag", "summary": "Newsletter deep-dive into minimal retrieval-augmented generation with no heavy framework."},
+
+    {"source": "Simon Willison", "hours_ago": 12, "title": "Prompt injection through calendar invites: a worked example", "link": "https://example.org/simon/prompt-injection-calendar", "summary": "An agent reading calendar invites can be tricked; mitigations discussed."},
+
+    {"source": "Hacker News", "hours_ago": 1, "title": "Celebrity chef opens restaurant run entirely by robots", "link": "https://example.org/hn/robot-restaurant", "summary": "A celebrity-backed robot restaurant opens downtown."},
+    {"source": "r/LocalLLaMA", "hours_ago": 2, "title": "Free GPU giveaway - click to claim your crypto scam rewards", "link": "https://example.org/reddit/giveaway", "summary": "Spam post."},
+
+    {"source": "YouTube: Andrej Karpathy", "hours_ago": 11, "title": "Building Reliable Tool-Use Loops and Reasoning Agents from Scratch", "link": "https://example.org/yt/karpathy-agents", "summary": "[Transcript] In this 45-minute lecture walkthrough we build a minimal tool-calling agent loop, verify tool outputs before acting, and inspect failure traces."},
+    {"source": "Hacker News", "hours_ago": 10, "title": "Rust-based Python package manager hits 1.0", "link": "https://example.org/hn/pkg-manager", "summary": "Stable release of a fast Python packaging tool."},
+    {"source": "Hugging Face Blog", "hours_ago": 20, "title": "Fine-tuning small models for tool calling on a single GPU", "link": "https://example.org/hf/finetune-tools", "summary": "LoRA recipe for teaching a 3B model to call tools reliably."},
+    {"source": "r/MachineLearning", "hours_ago": 15, "title": "[N] Survey: 60% of companies now run RAG in production", "link": "https://example.org/reddit/rag-survey", "summary": "Repost of yesterday's industry survey."},
+    {"source": "Import AI (newsletter)", "hours_ago": 18, "title": "Import AI: Reasoning models and when thinking longer actually helps", "link": "https://example.org/importai/reasoning-length", "summary": "Newsletter analysis of reasoning compute scaling vs accuracy on coding and math."},
+    {"source": "Simon Willison", "hours_ago": 22, "title": "Multimodal models can now read receipts reliably - mostly", "link": "https://example.org/simon/multimodal-receipts", "summary": "Testing vision models on 200 real receipts."},
+    {"source": "Hacker News", "hours_ago": 30, "title": "Why SQLite is enough for most side projects", "link": "https://example.org/hn/sqlite", "summary": "Argument for simple storage."}
+  ]
+}

@@ -1,0 +1,13 @@
+[
+  {"day_offset": 0, "start": "09:30", "end": "11:30", "title": "SC6117 group meeting", "location": "NTU Hive"},
+  {"day_offset": 0, "start": "14:00", "end": "17:00", "title": "Part-time RA work", "location": "Lab"},
+  {"day_offset": 1, "start": "10:00", "end": "12:00", "title": "Lecture: Deep Learning", "location": "LT2"},
+  {"day_offset": 1, "start": "18:30", "end": "20:00", "title": "Dinner with friends"},
+  {"day_offset": 2, "start": "09:00", "end": "12:00", "title": "Part-time RA work", "location": "Lab"},
+  {"day_offset": 2, "start": "13:00", "end": "14:00", "title": "Supervisor check-in"},
+  {"day_offset": 3, "start": "14:00", "end": "17:00", "title": "Part-time RA work", "location": "Lab"},
+  {"day_offset": 4, "start": "10:00", "end": "12:00", "title": "Lecture: NLP", "location": "LT5"},
+  {"day_offset": 4, "start": "18:30", "end": "21:30", "title": "SC6117 class", "location": "LT25"},
+  {"day_offset": 5, "start": "11:00", "end": "13:00", "title": "Brunch"},
+  {"day_offset": 6, "start": "15:00", "end": "17:00", "title": "Family video call"}
+]
