@@ -1,0 +1,36 @@
+
+=== Baseline suggestions (10 references) ===
+  verified   https://arxiv.org/abs/2406.13352?utm_source=chatgpt.com  AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks
+  verified   https://arxiv.org/abs/2406.12045?utm_source=chatgpt.com  $τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World D
+  verified   https://arxiv.org/abs/2409.07429?utm_source=chatgpt.com  Agent Workflow Memory
+  verified   https://arxiv.org/abs/2405.15793?utm_source=chatgpt.com  SWE-agent: Agent-Computer Interfaces Enable Automated Software Enginee
+  verified   https://arxiv.org/search/?query=Inference+Scaling+for+Long-Horizon+Agentic+Tasks&searchtype=all&utm_source=chatgpt.com  HTTP 200
+  verified   https://arxiv.org/abs/2501.12948?utm_source=chatgpt.com  DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcem
+  verified   https://arxiv.org/abs/2505.09388?utm_source=chatgpt.com  Qwen3 Technical Report
+  verified   https://github.com/langchain-ai/langgraph?utm_source=chatgpt.com  HTTP 200
+  verified   https://modelcontextprotocol.io/?utm_source=chatgpt.com  HTTP 200
+  verified   https://github.com/UKGovernmentBEIS/inspect_ai?utm_source=chatgpt.com  HTTP 200
+  verified 10/10 · made up 0/10 · unchecked 0/10
+
+=== Our agent's rated picks (14 references) ===
+  verified   https://arxiv.org/abs/2604.15579v2  Don't Make Models Guess Security and Safety: Symbolic Guardrails for D
+  verified   https://arxiv.org/abs/2605.18565v3  MINTEval: Evaluating Memory under Multi-Target Interference in Long-Ho
+  verified   https://arxiv.org/abs/2609.13731v1  Trustworthy Agentic AI: A Comprehensive Cybersecurity and Systems Surv
+  verified   https://arxiv.org/abs/2610.39324v1  MRC-MMAgent: Reinforcement Learning for Multi-Role Collaboration in Mu
+  verified   https://arxiv.org/abs/2611.19649v1  LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transf
+  verified   https://github.com/huggingface/smolagents/releases/tag/v1.26.0  HTTP 200
+  verified   https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45  HTTP 200
+  verified   https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0  HTTP 200
+  verified   https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF  AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+  verified   https://huggingface.co/CohereLabs/cohere-transcribe-2.0  CohereLabs/cohere-transcribe-2.0
+  verified   https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset  lmarena-ai/leaderboard-dataset
+  verified   https://huggingface.co/google/cellgemma-e4b  google/cellgemma-e4b
+  verified   https://huggingface.co/spaces/lmarena-ai/chatbot-arena-leaderboard  lmarena-ai/arena-leaderboard
+  verified   https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard  open-llm-leaderboard/open_llm_leaderboard
+  verified 14/14 · made up 0/14 · unchecked 0/14
+
+=== Additional title check for baseline item 5 ===
+Requested title: Inference Scaling for Long-Horizon Agentic Tasks
+Query URL: https://export.arxiv.org/api/query?search_query=ti%3A%22Inference+Scaling+for+Long-Horizon+Agentic+Tasks%22&max_results=5
+HTTP 200 · arXiv totalResults: 0
+Named paper unsubstantiated. The original search URL was reachable.

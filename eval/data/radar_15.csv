@@ -1,0 +1,16 @@
+item,source_date,kind,title,link,relevant,new_to_me,verify_status,page_opened,verification_evidence
+1,2026-12-03,tool,langchain-ai/langgraph — langgraph-cli==0.4.45,https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45,1,1,verified,1,https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45
+2,2026-12-03,leaderboard,Hugging Face Open LLM Leaderboard (updated 2026-05-27),https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard,1,1,verified,1,https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard
+3,2026-12-03,tool,huggingface/smolagents — v1.26.0,https://github.com/huggingface/smolagents/releases/tag/v1.26.0,0,1,verified,1,https://github.com/huggingface/smolagents/releases/tag/v1.26.0
+4,2026-12-04,tool,pydantic/pydantic-ai — v2.78.0,https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0,1,1,verified,1,https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0
+5,2026-12-04,leaderboard,LMArena Text Arena SOTA Leaderboard (2026-11-22),https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset,0,1,verified,1,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+6,2026-12-04,paper,MINTEval: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems,https://arxiv.org/abs/2605.18565v3,0,1,verified,1,https://arxiv.org/abs/2605.18565v3
+7,2026-12-05,leaderboard,LMArena Agent Arena SOTA Leaderboard (2026-12-04),https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset,1,0,verified,1,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+8,2026-12-05,paper,Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents,https://arxiv.org/abs/2604.15579v2,0,1,verified,1,https://arxiv.org/abs/2604.15579v2
+9,2026-12-05,paper,LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers,https://arxiv.org/abs/2611.19649v1,0,1,verified,,https://arxiv.org/abs/2611.19649v1
+10,2026-12-06,leaderboard,LMArena (Chatbot Arena) SOTA Leaderboard (updated 2026-02-21),https://huggingface.co/spaces/lmarena-ai/chatbot-arena-leaderboard,1,0,verified,1,https://huggingface.co/spaces/lmarena-ai/chatbot-arena-leaderboard
+11,2026-12-06,paper,"Trustworthy Agentic AI: A Comprehensive Cybersecurity and Systems Survey on Threat Landscapes, Defense Architectures, and Open Challenges",https://arxiv.org/abs/2609.13731v1,0,1,verified,1,https://arxiv.org/abs/2609.13731v1
+12,2026-12-06,paper,MRC-MMAgent: Reinforcement Learning for Multi-Role Collaboration in Multimodal Tool-Using Agents,https://arxiv.org/abs/2610.39324v1,1,1,verified,1,https://arxiv.org/abs/2610.39324v1
+13,2026-12-07,model,CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition),https://huggingface.co/CohereLabs/cohere-transcribe-2.0,0,1,verified,1,CohereLabs/cohere-transcribe-2.0
+14,2026-12-07,model,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text),https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,1,1,verified,1,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+15,2026-12-07,model,google/cellgemma-e4b (text-generation),https://huggingface.co/google/cellgemma-e4b,0,1,verified,1,google/cellgemma-e4b

@@ -1,0 +1,10 @@
+https://arxiv.org/abs/2406.13352?utm_source=chatgpt.com
+https://arxiv.org/abs/2406.12045?utm_source=chatgpt.com
+https://arxiv.org/abs/2409.07429?utm_source=chatgpt.com
+https://arxiv.org/abs/2405.15793?utm_source=chatgpt.com
+https://arxiv.org/search/?query=Inference+Scaling+for+Long-Horizon+Agentic+Tasks&searchtype=all&utm_source=chatgpt.com
+https://arxiv.org/abs/2501.12948?utm_source=chatgpt.com
+https://arxiv.org/abs/2505.09388?utm_source=chatgpt.com
+https://github.com/langchain-ai/langgraph?utm_source=chatgpt.com
+https://modelcontextprotocol.io/?utm_source=chatgpt.com
+https://github.com/UKGovernmentBEIS/inspect_ai?utm_source=chatgpt.com
