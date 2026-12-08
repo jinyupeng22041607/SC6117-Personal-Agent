@@ -1,0 +1,5 @@
+date,arm,shown_as,rating_1to5,useful_items,items_shown,missed_stories,logged_at
+2026-12-03,ours,Digest X,4,3,5,,2026-12-03T21:59:44+08:00
+2026-12-03,baseline,Digest Y,3,2,5,,2026-12-03T21:59:44+08:00
+2026-12-04,baseline,Digest X,5,3,5,,2026-12-04T09:47:02+08:00
+2026-12-04,ours,Digest Y,4,3,5,,2026-12-04T09:47:02+08:00

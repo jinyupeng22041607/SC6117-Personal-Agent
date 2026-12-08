@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-04",
+  "captured_at": "2026-12-04T09:42+08:00",
+  "source": "live",
+  "source_counts": {
+    "Hacker News (front page)": 20,
+    "Hacker News (AI, 50+ points)": 15,
+    "Lobsters (AI)": 3,
+    "Hugging Face Blog": 3,
+    "Simon Willison": 5,
+    "Latent Space (newsletter)": 2
+  },
+  "dated_last_48h": 48,
+  "errors": [],
+  "skipped_reddit": [
+    "r/LocalLLaMA",
+    "r/MachineLearning"
+  ],
+  "input_count": 48,
+  "inputs": [
+    {
+      "id": "6adc200fb4c4",
+      "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 08:55:48"
+    },
+    {
+      "id": "936b94cf1ce5",
+      "title": "The post-quantum right answers for December 2026",
+      "link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 08:33:40"
+    },
+    {
+      "id": "00183b004892",
+      "title": "Personal Finance in Claude",
+      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 08:23:05"
+    },
+    {
+      "id": "1911f7b9c97f",
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 07:09:47"
+    },
+    {
+      "id": "a23b798ff9f8",
+      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+      "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 05:45:42"
+    },
+    {
+      "id": "2545dedd66f6",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 05:41:18"
+    },
+    {
+      "id": "225bb71a6b4b",
+      "title": "Honeypots that hack the hacking agent back",
+      "link": "https://github.com/NebuSec/ArtexPot",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 05:20:34"
+    },
+    {
+      "id": "68bf163bbab6",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 04:30:54"
+    },
+    {
+      "id": "236ba297209e",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 04:15:19"
+    },
+    {
+      "id": "4ec7c84b0fe4",
+      "title": "NixOS 26.11",
+      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 03:24:34"
+    },
+    {
+      "id": "60c467420047",
+      "title": "Flux 3.1 Image",
+      "link": "https://bfl.ai/blog/flux-3-1",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 02:30:20"
+    },
+    {
+      "id": "7a1fb5cf2686",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 02:29:02"
+    },
+    {
+      "id": "27013ee30fa1",
+      "title": "Prelude 9B open European model",
+      "link": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 01:32:51"
+    },
+    {
+      "id": "82167a400b8f",
+      "title": "Rex is now available to everyone",
+      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 01:20:53"
+    },
+    {
+      "id": "7f67fa0273f1",
+      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "link": "https://arktype.io/docs/blog/3.0",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 01:15:40"
+    },
+    {
+      "id": "28f674e0985d",
+      "title": "Laravel for COBOL",
+      "link": "https://github.com/pihedy/laravel-cobol",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 00:37:44"
+    },
+    {
+      "id": "e320273d07e8",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-04 00:22:57"
+    },
+    {
+      "id": "386f9e1a0080",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 23:52:34"
+    },
+    {
+      "id": "c1c8b7e0b2de",
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "link": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 23:40:53"
+    },
+    {
+      "id": "02336fe9a933",
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "link": "https://github.com/giovantenne/nixorium",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 22:15:12"
+    },
+    {
+      "id": "6749498c72ac",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-04 04:58:47"
+    },
+    {
+      "id": "157dc7ef0522",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "link": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-04 01:59:50"
+    },
+    {
+      "id": "dd8a18a033fe",
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "link": "https://ai-killchain.airwars.org",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-03 16:18:38"
+    },
+    {
+      "id": "fb4e6a1262e0",
+      "title": "Agent harnesses need their eBPF",
+      "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-03 11:55:54"
+    },
+    {
+      "id": "c0176f3944c9",
+      "title": "Sanders Declares a National Emergency on AI",
+      "link": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-03 09:34:12"
+    },
+    {
+      "id": "1dddb530f1cc",
+      "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-03 08:23:12"
+    },
+    {
+      "id": "902bface9520",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-03 05:26:00"
+    },
+    {
+      "id": "1620cb5b6d4f",
+      "title": "Truss: A programming language optimized for agent-written software",
+      "link": "https://github.com/finiteloop/truss",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-03 02:51:35"
+    },
+    {
+      "id": "8aac28745f51",
+      "title": "AI adoption is an org design problem",
+      "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-03 02:22:32"
+    },
+    {
+      "id": "78563b746a68",
+      "title": "SubQSavant: 4M Context Window LLM",
+      "link": "https://subq.ai/",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-03 00:21:27"
+    },
+    {
+      "id": "18bf94fcbac6",
+      "title": "AI 'prepping' for the medium term",
+      "link": "https://anil.recoil.org/notes/ai-prepping",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-03 00:04:33"
+    },
+    {
+      "id": "5124a3a671b1",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-02 22:48:05"
+    },
+    {
+      "id": "13a779a92103",
+      "title": "Objections to \"AI\"",
+      "link": "https://eugenrochko.com/robots",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-02 22:34:39"
+    },
+    {
+      "id": "a545ac3dd2f0",
+      "title": "The bitter lesson ate your AI factory",
+      "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-02 19:52:13"
+    },
+    {
+      "id": "8b6b82f76dc9",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Hacker News (AI, 50+ points)",
+      "published": "2026-12-02 09:56:11"
+    },
+    {
+      "id": "e0fbf9a1eae7",
+      "title": "The Riemann Hypothesis for humans",
+      "link": "https://arxiv.org/html/2612.03144v1",
+      "source": "Lobsters (AI)",
+      "published": "2026-12-04 03:45:25"
+    },
+    {
+      "id": "f65bf65ee9aa",
+      "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+      "link": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+      "source": "Lobsters (AI)",
+      "published": "2026-12-04 03:21:28"
+    },
+    {
+      "id": "3c3a571be86a",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "link": "https://8e9f.github.io/amber_eye/",
+      "source": "Lobsters (AI)",
+      "published": "2026-12-03 02:31:50"
+    },
+    {
+      "id": "c794660dc50f",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog",
+      "published": "2026-12-03 23:55:32"
+    },
+    {
+      "id": "89c5d2b005a4",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "published": "2026-12-03 13:01:31"
+    },
+    {
+      "id": "1892b127ca8e",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face Blog",
+      "published": "2026-12-02 23:06:47"
+    },
+    {
+      "id": "f15f71e32aec",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "Simon Willison",
+      "published": "2026-12-04 07:59:21"
+    },
+    {
+      "id": "63a15405048f",
+      "title": "datasette-graphql 3.1a0",
+      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "Simon Willison",
+      "published": "2026-12-04 03:04:57"
+    },
+    {
+      "id": "f1e3b90038dc",
+      "title": "Quoting Matthew Prince",
+      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "source": "Simon Willison",
+      "published": "2026-12-03 13:06:41"
+    },
+    {
+      "id": "e8a2dcab469a",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "source": "Simon Willison",
+      "published": "2026-12-03 07:59:03"
+    },
+    {
+      "id": "0f0397f30093",
+      "title": "datasette 1.0a47",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "source": "Simon Willison",
+      "published": "2026-12-03 04:09:05"
+    },
+    {
+      "id": "7a83223e0e4e",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "source": "Latent Space (newsletter)",
+      "published": "2026-12-03 14:03:43"
+    },
+    {
+      "id": "79bc851ddd65",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "source": "Latent Space (newsletter)",
+      "published": "2026-12-03 10:15:24"
+    }
+  ],
+  "groups": {
+    "X": {
+      "arm": "baseline",
+      "items": [
+        {
+          "id": "6adc200fb4c4",
+          "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+          "link": "https://drawsolve.com/blog/building-with-ai",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "936b94cf1ce5",
+          "title": "The post-quantum right answers for December 2026",
+          "link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "00183b004892",
+          "title": "Personal Finance in Claude",
+          "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "f15f71e32aec",
+          "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+          "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+          "sources": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "id": "1911f7b9c97f",
+          "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+          "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        }
+      ]
+    },
+    "Y": {
+      "arm": "ours",
+      "items": [
+        {
+          "id": "225bb71a6b4b",
+          "title": "Honeypots that hack the hacking agent back",
+          "link": "https://github.com/NebuSec/ArtexPot",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "79bc851ddd65",
+          "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+          "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+          "sources": [
+            "Latent Space (newsletter)"
+          ]
+        },
+        {
+          "id": "1620cb5b6d4f",
+          "title": "Truss: A programming language optimized for agent-written software",
+          "link": "https://github.com/finiteloop/truss",
+          "sources": [
+            "Hacker News (AI, 50+ points)"
+          ]
+        },
+        {
+          "id": "78563b746a68",
+          "title": "SubQSavant: 4M Context Window LLM",
+          "link": "https://subq.ai/",
+          "sources": [
+            "Hacker News (AI, 50+ points)"
+          ]
+        },
+        {
+          "id": "386f9e1a0080",
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        }
+      ]
+    }
+  },
+  "stats": {
+    "items": 48,
+    "clusters": 48,
+    "duplicates_removed": 0,
+    "new": 40
+  }
+}

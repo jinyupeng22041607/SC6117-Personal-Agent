@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-07",
+  "source": "browser_retrieved_live_rss_atom",
+  "as_of": "2026-12-07T20:07:58+08:00",
+  "window_start": "2026-12-05T20:07:58+08:00",
+  "source_counts": {
+    "Hacker News (official RSS)": 21,
+    "Simon Willison": 5
+  },
+  "input_count": 26,
+  "dated_last_48h": 26,
+  "collection_note": "The browser retrieved the original Simon Willison Atom feed and the official Hacker News RSS feed. The latter replaces the project-configured HNRSS gateway for this retest. The project Python process continued to encounter DNS error 11001. Ranking used the recorded feed fields with description excerpts where available, the original project algorithms, and the previously saved live-round history. This independently scored retest is for the same date as the rated archive session.",
+  "history_dates_used": [
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "inputs": [
+    {
+      "id": "97e21cfd9562",
+      "title": "RCE Exploit in TeamViewer",
+      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T19:35:17",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "5c1eb4c95579",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T18:46:20",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "10ae8c369347",
+      "title": "The smooth 4D Poincaré conjecture is apparently false",
+      "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T19:53:21",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "34b6cb99c4dc",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T11:31:52",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "d8fbf81ea0c1",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T11:19:31",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "1431546ca00e",
+      "title": "So all software is free as in money now?",
+      "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T16:43:46",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "2fd1b547f226",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T04:29:13",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "26ddf1b7e972",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "link": "https://wasmdroid.dev/",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T17:06:27",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "a835fb6cc8a6",
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T16:28:33",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "c23e5b105743",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T15:08:03",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "697d72a8b4d2",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+      "link": "https://chetaslua.github.io/pelican-ride/",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T11:41:28",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "6fab362a94cc",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T00:20:37",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "6eb8e0738965",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T09:58:58",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "a51d4415ac45",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T05:26:22",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "961e0cb6628c",
+      "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+      "link": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-06T15:53:47",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "84a18174b9ec",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "link": "https://github.com/matu6968/open-mt7601u-fw",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T05:33:36",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "f2d94beae2b6",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T00:04:41",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "25ccf90f4c6e",
+      "title": "The bitter lesson for agent memory",
+      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-06T08:06:28",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "c02977f00459",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "link": "https://raemond.com/enigma/",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T05:36:50",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "68ad145706fc",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T11:10:45",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "597141b7e5cc",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "link": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "Hacker News (official RSS)",
+      "published": "2026-12-07T06:53:09",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "id": "21811669dfc5",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "published": "2026-12-07T13:33:18",
+      "feed_url": "https://simonwillison.net/atom/everything/"
+    },
+    {
+      "id": "e9a5d0e989d3",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison",
+      "published": "2026-12-07T05:40:29",
+      "feed_url": "https://simonwillison.net/atom/everything/"
+    },
+    {
+      "id": "3472e9852ecd",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "published": "2026-12-06T07:57:34",
+      "feed_url": "https://simonwillison.net/atom/everything/"
+    },
+    {
+      "id": "78c9d60c21dd",
+      "title": "datasette-llm 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison",
+      "published": "2026-12-06T07:12:52",
+      "feed_url": "https://simonwillison.net/atom/everything/"
+    },
+    {
+      "id": "eae8be890443",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison",
+      "published": "2026-12-06T02:13:53",
+      "feed_url": "https://simonwillison.net/atom/everything/"
+    }
+  ],
+  "groups": {
+    "X": {
+      "arm": "ours",
+      "items": [
+        {
+          "id": "78c9d60c21dd",
+          "title": "datasette-llm 0.2a0",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "sources": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "id": "21811669dfc5",
+          "title": "LLM UI Smells & How to Avoid Them",
+          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "sources": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "id": "68ad145706fc",
+          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+          "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+          "sources": [
+            "Hacker News (official RSS)"
+          ]
+        },
+        {
+          "id": "25ccf90f4c6e",
+          "title": "The bitter lesson for agent memory",
+          "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "sources": [
+            "Hacker News (official RSS)"
+          ]
+        },
+        {
+          "id": "3472e9852ecd",
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "sources": [
+            "Simon Willison"
+          ]
+        }
+      ]
+    },
+    "Y": {
+      "arm": "baseline",
+      "items": [
+        {
+          "id": "10ae8c369347",
+          "title": "The smooth 4D Poincaré conjecture is apparently false",
+          "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+          "sources": [
+            "Hacker News (official RSS)"
+          ]
+        },
+        {
+          "id": "97e21cfd9562",
+          "title": "RCE Exploit in TeamViewer",
+          "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "sources": [
+            "Hacker News (official RSS)"
+          ]
+        },
+        {
+          "id": "5c1eb4c95579",
+          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+          "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "sources": [
+            "Hacker News (official RSS)"
+          ]
+        },
+        {
+          "id": "26ddf1b7e972",
+          "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+          "link": "https://wasmdroid.dev/",
+          "sources": [
+            "Hacker News (official RSS)"
+          ]
+        },
+        {
+          "id": "1431546ca00e",
+          "title": "So all software is free as in money now?",
+          "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+          "sources": [
+            "Hacker News (official RSS)"
+          ]
+        }
+      ]
+    }
+  }
+}

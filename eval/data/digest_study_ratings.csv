@@ -1,0 +1,6 @@
+study_date,collection_method,candidate_count,candidate_pool_available,personalized_group,personalized_score,personalized_useful_items,personalized_items_shown,baseline_group,baseline_score,baseline_useful_items,baseline_items_shown,reported_omissions,snapshot_file,rating_file
+2026-12-03,project_rss,34,true,X,4,3,5,Y,3,2,5,0,eval/evidence/module_b/2026-12-03.json,eval/evidence/module_b/2026-12-03-rating.json
+2026-12-04,project_rss,48,true,Y,4,3,5,X,5,3,5,0,eval/evidence/module_b/2026-12-04.json,eval/evidence/module_b/2026-12-04-rating.json
+2026-12-05,public_archive,21,true,X,4,2,5,Y,3,1,5,0,eval/evidence/module_b/2026-12-05-archive.json,eval/evidence/module_b/2026-12-05-archive-rating.json
+2026-12-06,archive_preview,79,false,X,4,2,5,Y,3,1,5,0,eval/evidence/module_b/2026-12-06-archive.json,eval/evidence/module_b/2026-12-06-archive-rating.json
+2026-12-07,browser_rss_atom,26,true,X,4,2,5,Y,3,1,5,0,eval/evidence/module_b/2026-12-07-browser-live.json,eval/evidence/module_b/2026-12-07-browser-live-rating.json

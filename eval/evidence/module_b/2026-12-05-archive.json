@@ -1,0 +1,405 @@
+{
+  "date": "2026-12-05",
+  "captured_at": "2026-12-06T00:39:16+08:00",
+  "as_of": "2026-12-05T23:59:59+08:00",
+  "window_start": "2026-12-03T23:59:59+08:00",
+  "source": "public_archive_backfill",
+  "source_counts": {
+    "Simon Willison": 5,
+    "Hacker News (archived front page)": 16
+  },
+  "dated_last_48h": 21,
+  "input_count": 21,
+  "errors": [],
+  "original_live_capture": "unavailable_due_to_dns_failure",
+  "archive_scope": "RSS Glue's Hacker News digest and Simon Willison's public weblog archive. The reconstruction covers the verified subset and is supplementary to the live-feed study. RSS feed coverage and full article summaries were not reproduced.",
+  "inputs": [
+    {
+      "id": "eb725a415862",
+      "title": "Quoting Lawrence Lessig",
+      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "source": "Simon Willison",
+      "published": "2026-12-05 14:14:00",
+      "provenance": {
+        "archive": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+        "archive_displayed_time": "2026-12-05 06:14",
+        "archive_display_timezone": "UTC",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "f85323e6db35",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-05 08:32:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50768834",
+        "archive_displayed_time": "2026-12-04 19:32",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "94ed6855d64a",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "source": "Simon Willison",
+      "published": "2026-12-05 07:54:00",
+      "provenance": {
+        "archive": "https://simonwillison.net/2026/Dec/4/talk-python/",
+        "archive_displayed_time": "2026-12-04 23:54",
+        "archive_display_timezone": "UTC",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "3d3fa7c7b04e",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "source": "Simon Willison",
+      "published": "2026-12-05 07:34:00",
+      "provenance": {
+        "archive": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+        "archive_displayed_time": "2026-12-04 23:34",
+        "archive_display_timezone": "UTC",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "384b94efe2a9",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-05 05:25:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50767100",
+        "archive_displayed_time": "2026-12-04 16:25",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "977b13d55e77",
+      "title": "Claude still falls for old jailbreak exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-05 02:03:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+        "archive_displayed_time": "2026-12-04 13:03",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "feb46bcae423",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "link": "https://blesswrong.com",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-05 01:48:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50764235",
+        "archive_displayed_time": "2026-12-04 12:48",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "28b623dd60bf",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "link": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-05 00:00:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+        "archive_displayed_time": "2026-12-04 11:00",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "f4d0cf5080bc",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "link": "https://cleanyour.tv",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 23:44:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50762368",
+        "archive_displayed_time": "2026-12-04 10:44",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "ca0a7fe17e30",
+      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "link": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 22:37:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50761388",
+        "archive_displayed_time": "2026-12-04 09:37",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "89df08a5f6c2",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 21:35:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50760520",
+        "archive_displayed_time": "2026-12-04 08:35",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "c5cd353e3e39",
+      "title": "Why aren't we working less?",
+      "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 21:21:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50760374",
+        "archive_displayed_time": "2026-12-04 08:21",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "8cea213a3eed",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 20:37:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50759957",
+        "archive_displayed_time": "2026-12-04 07:37",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "d7c31a933606",
+      "title": "Qwen4-35B-A3B",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 10:12:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50755448",
+        "archive_displayed_time": "2026-12-03 21:12",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "6adc200fb4c4",
+      "title": "I quit big tech to build with AI",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 08:55:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50754860",
+        "archive_displayed_time": "2026-12-03 19:55",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "f15f71e32aec",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "Simon Willison",
+      "published": "2026-12-04 07:59:00",
+      "provenance": {
+        "archive": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+        "archive_displayed_time": "2026-12-03 23:59",
+        "archive_display_timezone": "UTC",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "4ec7c84b0fe4",
+      "title": "NixOS 26.11",
+      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 03:24:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50751083",
+        "archive_displayed_time": "2026-12-03 14:24",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "63a15405048f",
+      "title": "datasette-graphql 3.1a0",
+      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "Simon Willison",
+      "published": "2026-12-04 03:04:00",
+      "provenance": {
+        "archive": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+        "archive_displayed_time": "2026-12-03 19:04",
+        "archive_display_timezone": "UTC",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "27013ee30fa1",
+      "title": "Prelude 9B open European model",
+      "link": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 01:32:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50749376",
+        "archive_displayed_time": "2026-12-03 12:32",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "82167a400b8f",
+      "title": "Rex is now available to everyone",
+      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 01:20:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50749139",
+        "archive_displayed_time": "2026-12-03 12:20",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    },
+    {
+      "id": "e320273d07e8",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-04 00:22:00",
+      "provenance": {
+        "archive": "https://rssglue.subdavis.com/api/posts?feed_id=digest-hn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50748168",
+        "archive_displayed_time": "2026-12-03 11:22",
+        "archive_display_timezone": "America/New_York",
+        "timestamp_precision": "minute"
+      }
+    }
+  ],
+  "groups": {
+    "X": {
+      "arm": "ours",
+      "items": [
+        {
+          "id": "94ed6855d64a",
+          "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+          "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+          "sources": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "id": "eb725a415862",
+          "title": "Quoting Lawrence Lessig",
+          "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+          "sources": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "id": "f85323e6db35",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "link": "https://echo.ls/dots-cwc/",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        },
+        {
+          "id": "384b94efe2a9",
+          "title": "I just heard from a reliable source that ECC P-256 was broken",
+          "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        },
+        {
+          "id": "977b13d55e77",
+          "title": "Claude still falls for old jailbreak exploits",
+          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        }
+      ]
+    },
+    "Y": {
+      "arm": "baseline",
+      "items": [
+        {
+          "id": "eb725a415862",
+          "title": "Quoting Lawrence Lessig",
+          "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+          "sources": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "id": "f85323e6db35",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "link": "https://echo.ls/dots-cwc/",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        },
+        {
+          "id": "94ed6855d64a",
+          "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+          "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+          "sources": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "id": "3d3fa7c7b04e",
+          "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+          "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+          "sources": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "id": "384b94efe2a9",
+          "title": "I just heard from a reliable source that ECC P-256 was broken",
+          "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        }
+      ]
+    }
+  },
+  "stats": {
+    "items": 21,
+    "clusters": 21,
+    "duplicates_removed": 0,
+    "new": 13
+  }
+}

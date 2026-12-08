@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "source": "archive_preview_no_local_history",
+  "participant": "primary_rater",
+  "logged_at": "2026-12-06T14:15:02+08:00",
+  "groups": {
+    "X": {
+      "score": 4,
+      "indices": [
+        3,
+        4
+      ]
+    },
+    "Y": {
+      "score": 3,
+      "indices": [
+        1
+      ]
+    }
+  },
+  "missed_stories": []
+}

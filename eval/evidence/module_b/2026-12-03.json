@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-03",
+  "captured_at": "2026-12-03T21:32+08:00",
+  "source": "live",
+  "source_counts": {
+    "Hacker News (front page)": 20,
+    "Lobsters (AI)": 1,
+    "Hugging Face Blog": 5,
+    "Simon Willison": 8
+  },
+  "dated_last_48h": 34,
+  "errors": [
+    "Hacker News (AI, 50+ points): HTTPError: HTTP Error 502: Bad Gateway",
+    "Latent Space (newsletter): URLError: <urlopen error timed out>"
+  ],
+  "skipped_reddit": [
+    "r/LocalLLaMA",
+    "r/MachineLearning"
+  ],
+  "input_count": 34,
+  "inputs": [
+    {
+      "id": "1372fb104537",
+      "title": "Stop It. Just Stop It",
+      "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 20:40:15"
+    },
+    {
+      "id": "b7d49b4f78db",
+      "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+      "link": "https://github.com/hyscaler/HyScribe",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 20:28:00"
+    },
+    {
+      "id": "0ab6bb69cccb",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "link": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 20:26:38"
+    },
+    {
+      "id": "ef2af2f2da58",
+      "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+      "link": "https://data.yappman.com/shelf-price-index/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 18:23:15"
+    },
+    {
+      "id": "dd8a18a033fe",
+      "title": "Anatomy of an AI Kill Chain",
+      "link": "https://ai-killchain.airwars.org",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 16:18:38"
+    },
+    {
+      "id": "177f26801583",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 16:07:51"
+    },
+    {
+      "id": "c7f6efbdce6a",
+      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "link": "https://jiga.io/about-us/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 15:00:05"
+    },
+    {
+      "id": "2c52a2c4fac5",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 11:58:00"
+    },
+    {
+      "id": "fb4e6a1262e0",
+      "title": "Agent harnesses need their eBPF",
+      "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 11:55:54"
+    },
+    {
+      "id": "80cc2a270d4d",
+      "title": "Why the NSA Wants You to Hurry",
+      "link": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 09:07:42"
+    },
+    {
+      "id": "3076e5ad9f6e",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "link": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 05:52:43"
+    },
+    {
+      "id": "902bface9520",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 05:26:00"
+    },
+    {
+      "id": "de23576704ff",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 04:28:54"
+    },
+    {
+      "id": "265a605c6901",
+      "title": "What to Make of the NSA Advisory",
+      "link": "https://words.filippo.io/nsa-advisory/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 03:24:41"
+    },
+    {
+      "id": "4b8bb2e5f3ee",
+      "title": "Zig gets improved float parser/formatter",
+      "link": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 02:42:21"
+    },
+    {
+      "id": "1bc54e021561",
+      "title": "Laravel Go",
+      "link": "https://github.com/laravel/go",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 02:16:11"
+    },
+    {
+      "id": "ba3b08d2791f",
+      "title": "The end of freelance web development",
+      "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 02:00:41"
+    },
+    {
+      "id": "138485a64437",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "link": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-03 00:35:22"
+    },
+    {
+      "id": "5729b9b41ece",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-02 23:52:27"
+    },
+    {
+      "id": "9480138cb8b8",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "Hacker News (front page)",
+      "published": "2026-12-02 23:41:51"
+    },
+    {
+      "id": "3c3a571be86a",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "link": "https://8e9f.github.io/amber_eye/",
+      "source": "Lobsters (AI)",
+      "published": "2026-12-03 02:31:50"
+    },
+    {
+      "id": "89c5d2b005a4",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "published": "2026-12-03 13:01:31"
+    },
+    {
+      "id": "622a06fa28d8",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog",
+      "published": "2026-12-02 23:59:23"
+    },
+    {
+      "id": "1892b127ca8e",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face Blog",
+      "published": "2026-12-02 23:06:47"
+    },
+    {
+      "id": "d477ee79a8a9",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "link": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face Blog",
+      "published": "2026-12-02 08:00:00"
+    },
+    {
+      "id": "9481c9bad7bc",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face Blog",
+      "published": "2026-12-01 23:50:26"
+    },
+    {
+      "id": "f1e3b90038dc",
+      "title": "Quoting Matthew Prince",
+      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "source": "Simon Willison",
+      "published": "2026-12-03 13:06:41"
+    },
+    {
+      "id": "e8a2dcab469a",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "source": "Simon Willison",
+      "published": "2026-12-03 07:59:03"
+    },
+    {
+      "id": "0f0397f30093",
+      "title": "datasette 1.0a47",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "source": "Simon Willison",
+      "published": "2026-12-03 04:09:05"
+    },
+    {
+      "id": "950eee3f42c8",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "source": "Simon Willison",
+      "published": "2026-12-02 07:59:01"
+    },
+    {
+      "id": "6b603d60703f",
+      "title": "datasette 1.0a46",
+      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "source": "Simon Willison",
+      "published": "2026-12-02 07:08:10"
+    },
+    {
+      "id": "65d50cc0e29f",
+      "title": "ty 1.0",
+      "link": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source": "Simon Willison",
+      "published": "2026-12-02 05:53:09"
+    },
+    {
+      "id": "a72faa6ecb7a",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "source": "Simon Willison",
+      "published": "2026-12-02 04:48:54"
+    },
+    {
+      "id": "84c55c0383d4",
+      "title": "Quoting Josh Dunsterville",
+      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "source": "Simon Willison",
+      "published": "2026-12-02 00:10:18"
+    }
+  ],
+  "groups": {
+    "X": {
+      "arm": "ours",
+      "items": [
+        {
+          "id": "fb4e6a1262e0",
+          "title": "Agent harnesses need their eBPF",
+          "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "622a06fa28d8",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "link": "https://huggingface.co/blog/allenai/molmoweb2",
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "id": "1372fb104537",
+          "title": "Stop It. Just Stop It",
+          "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "b7d49b4f78db",
+          "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+          "link": "https://github.com/hyscaler/HyScribe",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "0ab6bb69cccb",
+          "title": "Cloudflare will be fully post-quantum in 2027",
+          "link": "https://blog.cloudflare.com/project-quantum-leap/",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        }
+      ]
+    },
+    "Y": {
+      "arm": "baseline",
+      "items": [
+        {
+          "id": "1372fb104537",
+          "title": "Stop It. Just Stop It",
+          "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "b7d49b4f78db",
+          "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+          "link": "https://github.com/hyscaler/HyScribe",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "0ab6bb69cccb",
+          "title": "Cloudflare will be fully post-quantum in 2027",
+          "link": "https://blog.cloudflare.com/project-quantum-leap/",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "ef2af2f2da58",
+          "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+          "link": "https://data.yappman.com/shelf-price-index/",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        },
+        {
+          "id": "dd8a18a033fe",
+          "title": "Anatomy of an AI Kill Chain",
+          "link": "https://ai-killchain.airwars.org",
+          "sources": [
+            "Hacker News (front page)"
+          ]
+        }
+      ]
+    }
+  },
+  "stats": {
+    "items": 34,
+    "clusters": 34,
+    "duplicates_removed": 0,
+    "new": 34
+  }
+}

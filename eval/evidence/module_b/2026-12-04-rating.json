@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-04",
+  "participant": "primary_rater",
+  "logged_at": "2026-12-04T09:47:02+08:00",
+  "groups": {
+    "X": {
+      "score": 5,
+      "indices": [
+        1,
+        3,
+        5
+      ]
+    },
+    "Y": {
+      "score": 4,
+      "indices": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "missed_stories": []
+}

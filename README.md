@@ -74,6 +74,8 @@ uv run python eval/check_links.py eval/data/baseline_refs.txt   # C: are ChatGPT
 ```
 
 - **B**: rate both digests in the News tab every day for ≥ 5 days (blind; order flips by date).
+  The [five-day Module B evaluation](eval/SC6117_B_Five_Day_Summary.md) includes the paired ratings,
+  collection methods, and saved digests.
 - **C**: rate each pick "relevant" / "new to me"; compare made-up links vs plain ChatGPT.
 - **D**: violations by type and by category (normal, deadline cluster, busy calendar,
   slipped, infeasible). In infeasible weeks the right answer is a warning, not a broken rule.

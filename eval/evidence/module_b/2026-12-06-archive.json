@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-06",
+  "as_of": "2026-12-06T12:22:00+08:00",
+  "window_start": "2026-12-04T12:22:00+08:00",
+  "archived_at": "2026-12-06T14:07:26+08:00",
+  "source": "archive_preview_no_local_history",
+  "reported_input_count": 79,
+  "candidate_pool_available": false,
+  "provenance": [
+    "https://hackernews.betacat.io/",
+    "https://simonwillison.net/2026/Dec/"
+  ],
+  "method_note": "This checkpoint preserves the exact order and links of the two previously displayed lists. The original workflow was unavailable. Default project preferences were used without local seen-story history or learned feedback. Hacker News uses submission time. The 79-item input pool from the preview is not stored in this checkpoint.",
+  "rating": null,
+  "groups": {
+    "X": {
+      "arm": "ours",
+      "items": [
+        {
+          "id": "78c9d60c21dd",
+          "title": "datasette-llm 0.2a0",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "published": "2026-12-06T07:12:00+08:00",
+          "sources": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "id": "58b91e16b675",
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "published": "2026-12-06T10:30:00+08:00",
+          "sources": [
+            "Hacker News"
+          ]
+        },
+        {
+          "id": "25ccf90f4c6e",
+          "title": "The bitter lesson for agent memory",
+          "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "published": "2026-12-06T08:06:28+08:00",
+          "sources": [
+            "Hacker News"
+          ]
+        },
+        {
+          "id": "65c3db178116",
+          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "link": "https://ghollbeck.github.io/claude-coke-blog/",
+          "published": "2026-12-06T08:06:27+08:00",
+          "sources": [
+            "Hacker News"
+          ]
+        },
+        {
+          "id": "3472e9852ecd",
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "published": "2026-12-06T07:57:00+08:00",
+          "sources": [
+            "Simon Willison"
+          ]
+        }
+      ]
+    },
+    "Y": {
+      "arm": "baseline",
+      "items": [
+        {
+          "id": "37bb3177f460",
+          "title": "Practical Quantum Safe Bitcoin",
+          "link": "https://github.com/EspressoSystems/PQSB",
+          "published": "2026-12-06T11:01:19+08:00",
+          "sources": [
+            "Hacker News"
+          ]
+        },
+        {
+          "id": "58b91e16b675",
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "published": "2026-12-06T10:30:00+08:00",
+          "sources": [
+            "Hacker News"
+          ]
+        },
+        {
+          "id": "85a5e8232f73",
+          "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+          "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+          "published": "2026-12-06T10:29:31+08:00",
+          "sources": [
+            "Hacker News"
+          ]
+        },
+        {
+          "id": "a95398b28961",
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "published": "2026-12-06T10:14:12+08:00",
+          "sources": [
+            "Hacker News"
+          ]
+        },
+        {
+          "id": "f8a509066973",
+          "title": "Open Music Theory",
+          "link": "https://viva.pressbooks.pub/openmusictheory/",
+          "published": "2026-12-06T10:03:12+08:00",
+          "sources": [
+            "Hacker News"
+          ]
+        }
+      ]
+    }
+  }
+}

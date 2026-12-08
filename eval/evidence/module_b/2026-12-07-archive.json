@@ -1,0 +1,640 @@
+{
+  "date": "2026-12-07",
+  "as_of": "2026-12-07T19:06:00+08:00",
+  "window_start": "2026-12-05T19:06:00+08:00",
+  "source": "public_archive_backfill",
+  "source_counts": {
+    "Hacker News (archived front page)": 58,
+    "Simon Willison": 5
+  },
+  "input_count": 63,
+  "dated_last_48h": 63,
+  "history_dates_used": [
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "method_note": "Public archive reconstruction because live RSS DNS lookup was unavailable. Both arms use one candidate pool and the on-disk project algorithms. Hacker News candidates use verified submission times and archive metadata. The article links resolved for display after ranking are recorded separately from input links. The original RSS coverage was not restored.",
+  "stats": {
+    "items": 63,
+    "clusters": 62,
+    "duplicates_removed": 1,
+    "new": 62
+  },
+  "inputs": [
+    {
+      "id": "4d576d2bc2ef",
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 16:28:33",
+      "archive_url": "https://hackernews.betacat.io/",
+      "article_url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware"
+    },
+    {
+      "id": "b9bb8d0ca174",
+      "title": "The Nvidia Trainwreck",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 15:28:53",
+      "archive_url": "https://hackernews.betacat.io/",
+      "article_url": "https://www.youtube.com/watch?v=e0gg-QU7tTo"
+    },
+    {
+      "id": "fd06af8716a2",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 15:08:03",
+      "archive_url": "https://hackernews.betacat.io/",
+      "article_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    },
+    {
+      "id": "ef5f992115bd",
+      "title": "Quantifying the Mathocalypse",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 13:41:56",
+      "archive_url": "https://hackernews.betacat.io/",
+      "article_url": "https://defensesindepth.bio/quantifying-the-mathocalypse/"
+    },
+    {
+      "id": "21811669dfc5",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "published": "2026-12-07 13:33:00",
+      "archive_url": "https://simonwillison.net/2026/Dec/",
+      "article_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+    },
+    {
+      "id": "17c09add7f20",
+      "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 11:57:18",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "085d353e54b6",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 11:41:28",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "8dc0fcca1ea7",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 11:31:52",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "4c3b8805f7d5",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 11:19:31",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "483c2ef0e83a",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 11:10:45",
+      "archive_url": "https://hackernews.betacat.io/",
+      "article_url": "https://www.cnas.org/publications/reports/sovereign-agents"
+    },
+    {
+      "id": "f12c0d603bf8",
+      "title": "The Proof in the Code",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 10:03:46",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "102dbd78b63d",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 09:58:58",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "5e5216f90503",
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 07:45:32",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "ba1dd181c99c",
+      "title": "French chateau owner takes Google to court over fake reviews",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 07:06:06",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "103b1b3b8358",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 06:59:51",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "84c623e867af",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 06:53:09",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "4972a1d70ac3",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 06:32:45",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "e9a5d0e989d3",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison",
+      "published": "2026-12-07 05:40:00",
+      "archive_url": "https://simonwillison.net/2026/Dec/"
+    },
+    {
+      "id": "81c4e92a9274",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 05:36:50",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "cc30fe1bb926",
+      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 05:36:40",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "9d2a125d36b1",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 05:33:36",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "fd4700e04c93",
+      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 05:29:40",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "f30948b17263",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 05:26:22",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "fd7752b825fd",
+      "title": "Bay Area man who took Bliss, one of most-viewed photos on Earth, dies",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 05:01:17",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "9c406cad48f8",
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 04:48:15",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "a0e66e3ef92f",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 04:29:13",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "fdd341ac387d",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 04:21:36",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "0041b272d37e",
+      "title": "John Scalzi – Five Years a Church Owner",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 04:16:22",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "09bcca5a4609",
+      "title": "Learnings from running an LLM honeypot network",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 04:02:17",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/",
+      "article_url": "https://vectoral.com/blog/llm-honeypot-network"
+    },
+    {
+      "id": "57744b1b4acf",
+      "title": "Robotic dog designed to scare off bears",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 02:38:33",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "b34294471a93",
+      "title": "How fast can you break an elliptic curve?",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 01:44:04",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "56c7056b9277",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 01:20:26",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "e4f8c14b0268",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 01:08:35",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "63e4b772a74e",
+      "title": "US home prices: record highs in dollars, but not after inflation",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 01:06:56",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "43305199e258",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 00:38:31",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "b6b46459a444",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 00:35:19",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "b7a99267520d",
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 00:32:32",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "df377d69c888",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 00:20:37",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "79618b582241",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-07 00:04:41",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "2d0881f3818e",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 22:46:23",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "47500fd93ef6",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 22:28:54",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "3dcd6df75ea2",
+      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 22:23:59",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "b4a52a83f1df",
+      "title": "LLM UI smells and how to avoid them",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 21:36:11",
+      "archive_url": "https://hackernews.betacat.io/"
+    },
+    {
+      "id": "952df0a38e0c",
+      "title": "An Antikythera Field Trip",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 20:57:20",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "c8793aa54d27",
+      "title": "Local models are good enough now",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 20:32:50",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "1747d20334bd",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 15:53:47",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "a567da22fc52",
+      "title": "Minisign 2 Is Here",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 14:49:14",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "e38c57032e6e",
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 14:12:48",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "7a55fbf80174",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 13:37:18",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "86f5fb0dac7b",
+      "title": "New York court bars Kalshi from offering sports bets to users under 21",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 12:38:39",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "95f60338d892",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 12:03:56",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "bed840185298",
+      "title": "Time to Replace the Managers with AI?",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 11:58:28",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "98ce7ae9a2dc",
+      "title": "Practical Quantum Safe Bitcoin",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 11:01:19",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "bd6652bf4f56",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 10:30:00",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/",
+      "article_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+    },
+    {
+      "id": "4c5721c8ba0f",
+      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 10:29:31",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "9f5fa02c51da",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 10:14:12",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "f7cff06aa26e",
+      "title": "Open Music Theory",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 10:03:12",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "a6ca6d150684",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 08:37:45",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "b23df8f3f369",
+      "title": "The bitter lesson for agent memory",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 08:06:28",
+      "archive_url": "https://hackernews.betacat.io/",
+      "article_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    },
+    {
+      "id": "f99a4b079b61",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "link": "",
+      "source": "Hacker News (archived front page)",
+      "published": "2026-12-06 08:06:27",
+      "archive_url": "https://hackernews.betacat.io/daily/2026-12-06/"
+    },
+    {
+      "id": "3472e9852ecd",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "published": "2026-12-06 07:57:00",
+      "archive_url": "https://simonwillison.net/2026/Dec/"
+    },
+    {
+      "id": "78c9d60c21dd",
+      "title": "datasette-llm 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison",
+      "published": "2026-12-06 07:12:00",
+      "archive_url": "https://simonwillison.net/2026/Dec/"
+    },
+    {
+      "id": "eae8be890443",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison",
+      "published": "2026-12-06 02:13:00",
+      "archive_url": "https://simonwillison.net/2026/Dec/"
+    }
+  ],
+  "groups": {
+    "X": {
+      "arm": "ours",
+      "items": [
+        {
+          "id": "21811669dfc5",
+          "title": "LLM UI Smells & How to Avoid Them",
+          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "published": "2026-12-07 13:33:00",
+          "sources": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "id": "483c2ef0e83a",
+          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+          "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+          "published": "2026-12-07 11:10:45",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        },
+        {
+          "id": "09bcca5a4609",
+          "title": "Learnings from running an LLM honeypot network",
+          "link": "https://vectoral.com/blog/llm-honeypot-network",
+          "published": "2026-12-07 04:02:17",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        },
+        {
+          "id": "bd6652bf4f56",
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "published": "2026-12-06 10:30:00",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        },
+        {
+          "id": "b23df8f3f369",
+          "title": "The bitter lesson for agent memory",
+          "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "published": "2026-12-06 08:06:28",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        }
+      ]
+    },
+    "Y": {
+      "arm": "baseline",
+      "items": [
+        {
+          "id": "4d576d2bc2ef",
+          "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+          "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+          "published": "2026-12-07 16:28:33",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        },
+        {
+          "id": "b9bb8d0ca174",
+          "title": "The Nvidia Trainwreck",
+          "link": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
+          "published": "2026-12-07 15:28:53",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        },
+        {
+          "id": "fd06af8716a2",
+          "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "published": "2026-12-07 15:08:03",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        },
+        {
+          "id": "ef5f992115bd",
+          "title": "Quantifying the Mathocalypse",
+          "link": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
+          "published": "2026-12-07 13:41:56",
+          "sources": [
+            "Hacker News (archived front page)"
+          ]
+        },
+        {
+          "id": "21811669dfc5",
+          "title": "LLM UI Smells & How to Avoid Them",
+          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "published": "2026-12-07 13:33:00",
+          "sources": [
+            "Simon Willison"
+          ]
+        }
+      ]
+    }
+  }
+}
