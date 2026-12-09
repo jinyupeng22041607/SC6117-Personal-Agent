@@ -1,0 +1,128 @@
+[
+  {
+    "start": "2026-12-07 08:00",
+    "end": "2026-12-07 10:00",
+    "kind": "study",
+    "task": "Quiz revision 0"
+  },
+  {
+    "start": "2026-12-07 10:15",
+    "end": "2026-12-07 12:15",
+    "kind": "study",
+    "task": "Quiz revision 0"
+  },
+  {
+    "start": "2026-12-07 19:15",
+    "end": "2026-12-07 20:15",
+    "kind": "exercise",
+    "task": null
+  },
+  {
+    "start": "2026-12-08 08:00",
+    "end": "2026-12-08 10:00",
+    "kind": "study",
+    "task": "Quiz revision 0"
+  },
+  {
+    "start": "2026-12-08 10:15",
+    "end": "2026-12-08 10:45",
+    "kind": "study",
+    "task": "Quiz revision 0"
+  },
+  {
+    "start": "2026-12-08 11:00",
+    "end": "2026-12-08 12:30",
+    "kind": "study",
+    "task": "Project report 0"
+  },
+  {
+    "start": "2026-12-09 08:00",
+    "end": "2026-12-09 10:00",
+    "kind": "study",
+    "task": "Project report 0"
+  },
+  {
+    "start": "2026-12-09 10:15",
+    "end": "2026-12-09 11:15",
+    "kind": "study",
+    "task": "Project report 0"
+  },
+  {
+    "start": "2026-12-09 11:30",
+    "end": "2026-12-09 12:30",
+    "kind": "study",
+    "task": "Assignment 0"
+  },
+  {
+    "start": "2026-12-09 17:00",
+    "end": "2026-12-09 18:00",
+    "kind": "exercise",
+    "task": null
+  },
+  {
+    "start": "2026-12-10 08:00",
+    "end": "2026-12-10 09:45",
+    "kind": "study",
+    "task": "Assignment 0"
+  },
+  {
+    "start": "2026-12-10 12:15",
+    "end": "2026-12-10 13:45",
+    "kind": "study",
+    "task": "Assignment 0"
+  },
+  {
+    "start": "2026-12-10 17:15",
+    "end": "2026-12-10 18:00",
+    "kind": "study",
+    "task": "Assignment 0"
+  },
+  {
+    "start": "2026-12-11 10:45",
+    "end": "2026-12-11 12:15",
+    "kind": "study",
+    "task": "Assignment 0"
+  },
+  {
+    "start": "2026-12-11 12:30",
+    "end": "2026-12-11 14:30",
+    "kind": "work",
+    "task": "Paper reading 0"
+  },
+  {
+    "start": "2026-12-11 19:15",
+    "end": "2026-12-11 19:45",
+    "kind": "work",
+    "task": "Paper reading 0"
+  },
+  {
+    "start": "2026-12-12 08:00",
+    "end": "2026-12-12 10:00",
+    "kind": "work",
+    "task": "Paper reading 0"
+  },
+  {
+    "start": "2026-12-12 10:15",
+    "end": "2026-12-12 12:15",
+    "kind": "work",
+    "task": "Coding sprint 0"
+  },
+  {
+    "start": "2026-12-12 17:00",
+    "end": "2026-12-12 18:00",
+    "kind": "exercise",
+    "task": null
+  },
+  {
+    "start": "2026-12-13 08:00",
+    "end": "2026-12-13 10:00",
+    "kind": "work",
+    "task": "Coding sprint 0"
+  },
+  {
+    "start": "2026-12-13 10:15",
+    "end": "2026-12-13 10:45",
+    "kind": "work",
+    "task": "Coding sprint 0"
+  }
+]

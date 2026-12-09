@@ -1,0 +1,11 @@
+id,category,hard,soft,counts
+normal_00,normal,1,0,"{""under_planned"": 1}"
+normal_01,normal,0,0,{}
+deadline_cluster_00,deadline_cluster,0,0,{}
+deadline_cluster_01,deadline_cluster,0,0,{}
+busy_calendar_00,busy_calendar,0,0,{}
+busy_calendar_01,busy_calendar,0,0,{}
+slipped_00,slipped,0,0,{}
+slipped_01,slipped,0,0,{}
+infeasible_00,infeasible,0,7,"{""no_buffer"": 7}"
+infeasible_01,infeasible,0,5,"{""no_buffer"": 5, ""under_planned"": 3}"

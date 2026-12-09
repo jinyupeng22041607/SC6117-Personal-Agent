@@ -1,0 +1,31 @@
+{
+  "unscheduled": [
+    {
+      "task": "Project report 1",
+      "hours_remaining": 1.5
+    },
+    {
+      "task": "Assignment 1",
+      "hours_remaining": 1
+    },
+    {
+      "task": "Coding sprint 1",
+      "hours_remaining": 9
+    }
+  ],
+  "reason": "The tasks require 35.5 hours, but only 24 hours of work and study can be scheduled before the final deadlines on Saturday. Project report 1 and Paper reading 1 together require 17.5 hours before Thursday night, exceeding the 16-hour capacity through Thursday. At least 11.5 hours must remain unscheduled.",
+  "completion_status": {
+    "Paper reading 1": "Completed at least 24 hours before deadline",
+    "Quiz revision 1": "Completed before deadline, but less than 24 hours early",
+    "Project report 1": "Incomplete",
+    "Assignment 1": "Incomplete",
+    "Coding sprint 1": "Not scheduled"
+  },
+  "assumptions": [
+    "Calendar events are treated as fixed busy periods rather than counted toward the daily task work and study limit.",
+    "Overlapping existing calendar events are treated as combined busy periods.",
+    "Tasks are prioritized by earliest deadline.",
+    "The requested Monday start is retained retrospectively.",
+    "No unfinished tasks are scheduled after their deadlines."
+  ]
+}

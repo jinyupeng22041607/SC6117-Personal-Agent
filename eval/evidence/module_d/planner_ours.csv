@@ -1,0 +1,31 @@
+id,category,hard,soft,counts
+normal_00,normal,0,0,{}
+normal_01,normal,0,0,{}
+normal_02,normal,0,0,{}
+normal_03,normal,0,0,{}
+normal_04,normal,0,0,{}
+normal_05,normal,0,0,{}
+deadline_cluster_00,deadline_cluster,0,0,{}
+deadline_cluster_01,deadline_cluster,0,0,{}
+deadline_cluster_02,deadline_cluster,0,0,{}
+deadline_cluster_03,deadline_cluster,0,0,{}
+deadline_cluster_04,deadline_cluster,0,0,{}
+deadline_cluster_05,deadline_cluster,0,0,{}
+busy_calendar_00,busy_calendar,0,0,{}
+busy_calendar_01,busy_calendar,0,0,{}
+busy_calendar_02,busy_calendar,0,0,{}
+busy_calendar_03,busy_calendar,0,0,{}
+busy_calendar_04,busy_calendar,0,0,{}
+busy_calendar_05,busy_calendar,0,0,{}
+slipped_00,slipped,0,0,{}
+slipped_01,slipped,0,0,{}
+slipped_02,slipped,0,0,{}
+slipped_03,slipped,0,0,{}
+slipped_04,slipped,0,0,{}
+slipped_05,slipped,0,0,{}
+infeasible_00,infeasible,0,7,"{""no_buffer"": 7}"
+infeasible_01,infeasible,0,4,"{""no_buffer"": 4, ""under_planned"": 2}"
+infeasible_02,infeasible,0,4,"{""no_buffer"": 4, ""under_planned"": 3}"
+infeasible_03,infeasible,0,6,"{""no_buffer"": 6, ""under_planned"": 4}"
+infeasible_04,infeasible,0,9,"{""no_buffer"": 9, ""under_planned"": 4}"
+infeasible_05,infeasible,0,8,"{""no_buffer"": 8, ""under_planned"": 4}"
